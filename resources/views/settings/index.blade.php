@@ -373,7 +373,7 @@
                                     <td class="fw-medium">{{ $field->name }}</td>
                                     <td><code>{{ $field->key }}</code></td>
                                     <td>{{ strtoupper($field->type) }} @if($field->options)<div class="small text-secondary">{{ implode(', ', $field->options) }}</div>@endif</td>
-                                    <td>{!! $field->is_required ? '<span class="badge bg-red-lt">Ya</span>' : '<span class="text-secondary">Tidak</span>' !!}</td>
+                                    <td>@if($field->is_required)<span class="badge bg-red-lt">Ya</span>@else<span class="text-secondary">Tidak</span>@endif</td>
                                     <td class="text-nowrap">
                                         <form method="post" action="{{ route('settings.fields.destroy', $field) }}" class="d-inline" onsubmit="return confirm('Hapus custom field ini?')">
                                             @csrf @method('DELETE')

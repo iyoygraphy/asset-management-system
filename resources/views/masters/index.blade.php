@@ -164,7 +164,7 @@
                                                 <div class="text-secondary small">{{ $item->employee_no ?? '—' }} {{ $item->position ? '· '.$item->position : '' }}</div>
                                             </td>
                                             <td class="small">{{ $item->department?->name ?? '—' }}<div class="text-secondary">{{ $item->branch?->name ?? '—' }}</div></td>
-                                            <td>{!! $item->user ? '<span class="badge bg-green-lt">Aktif ('.$item->user->email.')</span>' : '<span class="badge bg-secondary-lt">Tanpa Login</span>' !!}</td>
+                                            <td>@if($item->user)<span class="badge bg-green-lt">Aktif ({{ $item->user->email }})</span>@else<span class="badge bg-secondary-lt">Tanpa Login</span>@endif</td>
                                             <td>{{ $item->assets_count }}</td>
                                             <td class="text-nowrap">
                                                 <button type="button" class="btn btn-sm btn-outline-secondary btn-edit-master" data-type="employee" data-id="{{ $item->id }}" data-record='@json($item)'>Edit</button>
