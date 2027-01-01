@@ -3,7 +3,7 @@
 [![CI](https://github.com/iyoygraphy/asset-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/iyoygraphy/asset-demo/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-asset--demo.iyoygraphy.com-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://asset-demo.iyoygraphy.com)
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com)
-[![PHP](https://img.shields.io/badge/PHP-8.3+-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
+[![PHP](https://img.shields.io/badge/PHP-8.4+-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](composer.json)
 
 Sistem Manajemen Aset Perusahaan & Pelacakan Audit Fisik berbasis **Laravel 13** (kompatibel **PHP 8.3 – PHP 8.6**), **MySQL 8 / MariaDB**, **Tabler UI (Bootstrap 5 + Light/Dark Mode)**, **DataTables 2 + Yajra Server-Side**, dan **Select2 AJAX (Bootstrap 5 Theme)**.
