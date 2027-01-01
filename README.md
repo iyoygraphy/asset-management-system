@@ -1,16 +1,16 @@
 # Company Asset Management & Audit Tracking System
 
-[![CI](https://github.com/iyoygraphy/asset-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/iyoygraphy/asset-demo/actions/workflows/ci.yml)
+[![CI](https://github.com/iyoygraphy/asset-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/iyoygraphy/asset-management-system/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-asset--demo.iyoygraphy.com-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://asset-demo.iyoygraphy.com)
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com)
 [![PHP](https://img.shields.io/badge/PHP-8.4+-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](composer.json)
 
-Sistem Manajemen Aset Perusahaan & Pelacakan Audit Fisik berbasis **Laravel 13** (kompatibel **PHP 8.3 – PHP 8.6**), **MySQL 8 / MariaDB**, **Tabler UI (Bootstrap 5 + Light/Dark Mode)**, **DataTables 2 + Yajra Server-Side**, dan **Select2 AJAX (Bootstrap 5 Theme)**.
+Sistem Manajemen Aset Perusahaan & Pelacakan Audit Fisik berbasis **Laravel 13** (kompatibel **PHP 8.4.1+**), **MySQL 8 / MariaDB**, **Tabler UI (Bootstrap 5 + Light/Dark Mode)**, **DataTables 2 + Yajra Server-Side**, dan **Select2 AJAX (Bootstrap 5 Theme)**.
 
 ## Stack Teknis
 
-- **Framework:** Laravel 13 (`^13.0`), `php: ^8.3` di `composer.json` (siap untuk PHP 8.6 sekaligus kompatibel shared hosting cPanel PHP 8.3–8.5)
+- **Framework:** Laravel 13 (`^13.0`), `php: ^8.4.1` di `composer.json` (siap untuk PHP 8.6 sekaligus kompatibel PHP 8.4+)
 - **Database:** MySQL 8 / MariaDB
 - **UI/UX:** Tabler 1.4 + Tabler Icons + Light/Dark Mode + Custom Accent Color
 - **Tabel:** DataTables 2 (`datatables.net-bs5`) + `yajra/laravel-datatables-oracle` (Server-Side Processing)
@@ -44,7 +44,7 @@ Sistem Manajemen Aset Perusahaan & Pelacakan Audit Fisik berbasis **Laravel 13**
 
 ## Instalasi
 
-1. Pastikan server menjalankan **PHP 8.3+** (disarankan PHP 8.5/8.6) dan **MySQL 8 / MariaDB**.
+1. Pastikan server menjalankan **PHP 8.4.1+** dan **MySQL 8 / MariaDB**.
 2. Jalankan `composer install`.
 3. Pastikan folder `storage/` dan `bootstrap/cache/` dapat ditulis oleh PHP.
 4. Arahkan document root ke folder `public/` (atau jalankan `php artisan serve` untuk lokal).
