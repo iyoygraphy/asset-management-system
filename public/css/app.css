@@ -1,0 +1,394 @@
+:root {
+    --tblr-primary: #206bc4;
+}
+
+.page-wrapper {
+    min-width: 0;
+}
+
+.navbar-vertical .navbar-nav .nav-link-icon {
+    font-size: 1.15rem;
+    width: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.6rem;
+    opacity: 0.85;
+}
+
+.navbar-vertical .navbar-nav .nav-link.active .nav-link-icon {
+    opacity: 1;
+}
+
+.nav-section {
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.45);
+    padding: 1rem 1rem 0.35rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: inherit;
+    text-decoration: none;
+}
+
+.brand-name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    white-space: normal;
+    line-height: 1.2;
+    max-width: 165px;
+}
+
+.brand-mark {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: inline-grid;
+    place-items: center;
+    border-radius: 9px;
+    background: var(--tblr-primary);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.05rem;
+}
+
+.navbar-brand-image {
+    width: auto;
+    max-width: 155px;
+    max-height: 36px;
+    object-fit: contain;
+}
+
+.brand-mini-img {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.topbar {
+    min-height: 60px;
+}
+
+.page-body {
+    padding-top: 1.25rem;
+}
+
+.chart-box {
+    height: 255px;
+    position: relative;
+}
+
+.chart-box-lg {
+    height: 280px;
+    position: relative;
+}
+
+.auth-page,
+.setup-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, rgba(var(--tblr-primary-rgb, 32, 107, 196), 0.12), transparent 55%),
+                linear-gradient(135deg, #f3f6fb 0%, #f8fafc 60%, #eef5f2 100%);
+}
+
+.auth-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: inherit;
+    text-decoration: none;
+}
+
+.setup-wrap {
+    max-width: 920px;
+    margin: auto;
+}
+
+.setup-brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.check-row {
+    border: 1px solid var(--tblr-border-color);
+    border-radius: 8px;
+    padding: 0.65rem 0.85rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--tblr-bg-surface);
+}
+
+.asset-photo {
+    width: 100%;
+    height: 185px;
+    border-radius: 10px;
+    background: var(--tblr-bg-surface-secondary);
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    color: var(--tblr-secondary);
+    font-size: 3rem;
+}
+
+.asset-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 1rem;
+}
+
+.timeline-item {
+    position: relative;
+    display: flex;
+    gap: 1rem;
+    padding-bottom: 1.2rem;
+}
+
+.timeline-point {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-top: 0.35rem;
+    flex: 0 0 10px;
+}
+
+.timeline-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 14px;
+    bottom: 0;
+    width: 2px;
+    background: var(--tblr-border-color);
+}
+
+.timeline-content {
+    flex: 1;
+}
+
+.signature-canvas {
+    width: 100%;
+    height: 130px;
+    display: block;
+    background: #fbfcfe;
+    border: 1px dashed #b8c4d2;
+    border-radius: 8px;
+    touch-action: none;
+}
+
+.scanner-frame {
+    width: 100%;
+    min-height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--tblr-bg-surface-secondary);
+    border: 1px dashed var(--tblr-border-color);
+}
+
+.brand-preview {
+    max-width: 160px;
+    max-height: 52px;
+    object-fit: contain;
+    border: 1px solid var(--tblr-border-color);
+    padding: 0.25rem;
+    border-radius: 6px;
+    background: #ffffff;
+}
+
+.brand-preview-dark {
+    background: #172333;
+}
+
+.report-link {
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.report-link:hover {
+    color: inherit;
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1.25rem rgba(24, 36, 51, 0.08);
+}
+
+.report-icon {
+    height: 44px;
+    min-width: 44px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+.barcode-preview {
+    width: 168px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.kpi-card .kpi-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+/* Select2 Bootstrap 5 + Tabler Light & Dark Mode Integration */
+.select2-container--bootstrap-5 .select2-selection {
+    min-height: 36px;
+    border-color: var(--tblr-border-color);
+    background-color: var(--tblr-bg-forms, var(--tblr-bg-surface));
+    color: var(--tblr-body-color);
+    font-size: 0.875rem;
+}
+
+.select2-container--bootstrap-5.select2-container--focus .select2-selection,
+.select2-container--bootstrap-5.select2-container--open .select2-selection {
+    border-color: var(--tblr-primary);
+    box-shadow: 0 0 0 0.2rem rgba(var(--tblr-primary-rgb, 32, 107, 196), 0.2);
+}
+
+.select2-container--bootstrap-5 .select2-selection--single .select2-selection__rendered {
+    color: var(--tblr-body-color);
+    line-height: 1.5;
+}
+
+.select2-container--bootstrap-5 .select2-selection--multiple .select2-selection__rendered .select2-selection__choice {
+    background-color: rgba(var(--tblr-primary-rgb, 32, 107, 196), 0.12);
+    border-color: rgba(var(--tblr-primary-rgb, 32, 107, 196), 0.25);
+    color: var(--tblr-body-color);
+    font-size: 0.8rem;
+}
+
+.select2-container--bootstrap-5 .select2-dropdown {
+    z-index: 1065;
+    border-color: var(--tblr-border-color);
+    background-color: var(--tblr-bg-surface);
+    color: var(--tblr-body-color);
+}
+
+.select2-container--bootstrap-5 .select2-dropdown .select2-search .select2-search__field {
+    background-color: var(--tblr-bg-forms, var(--tblr-bg-surface));
+    border-color: var(--tblr-border-color);
+    color: var(--tblr-body-color);
+}
+
+.select2-container--bootstrap-5 .select2-dropdown .select2-results__options .select2-results__option {
+    color: var(--tblr-body-color);
+    font-size: 0.875rem;
+}
+
+.select2-container--bootstrap-5 .select2-dropdown .select2-results__options .select2-results__option.select2-results__option--highlighted {
+    background-color: rgba(var(--tblr-primary-rgb, 32, 107, 196), 0.14);
+    color: var(--tblr-body-color);
+}
+
+.select2-container--bootstrap-5 .select2-dropdown .select2-results__options .select2-results__option.select2-results__option--selected {
+    background-color: var(--tblr-primary);
+    color: #fff;
+}
+
+html[data-bs-theme="dark"] .auth-page,
+html[data-bs-theme="dark"] .setup-page {
+    background: linear-gradient(135deg, #0f172a 0%, #151f2e 100%);
+}
+
+html[data-bs-theme="dark"] .signature-canvas {
+    background: #ffffff;
+}
+
+html[data-bs-theme="dark"] .select2-container--bootstrap-5 .select2-selection__placeholder {
+    color: #8b9bb4;
+}
+
+/* Fix Tabler 1.4 customizable-select (appearance: base-select) double arrow in Chromium 135+ */
+select.form-select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+}
+
+select.form-select::picker-icon {
+    display: none !important;
+}
+
+/* DataTables 2 spacing polish */
+div.dt-container .row {
+    align-items: center;
+}
+
+div.dt-container .dt-length select.form-select {
+    width: auto !important;
+    min-width: 4.75rem !important;
+    display: inline-block !important;
+    padding-right: 2rem !important;
+    padding-left: 0.65rem !important;
+    height: auto !important;
+    line-height: 1.4 !important;
+    margin: 0 0.35rem;
+}
+
+.select2-container--bootstrap-5 .select2-selection--single .select2-selection__arrow {
+    display: none !important;
+}
+
+.dataTable th {
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.form-label.required::after {
+    content: " *";
+    color: #d63939;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+@media print {
+    .navbar,
+    .topbar,
+    .footer,
+    .page-header button,
+    .no-print {
+        display: none !important;
+    }
+
+    .page-wrapper {
+        margin: 0 !important;
+    }
+
+    .asset-label-print {
+        display: block !important;
+    }
+
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+    }
+}
